@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "courseworkGame", "courseworkGame.vcxproj", "{0601CD1F-6215-451F-B8CF-B1995F971BED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0601CD1F-6215-451F-B8CF-B1995F971BED}.Debug|x64.ActiveCfg = Debug|x64
+		{0601CD1F-6215-451F-B8CF-B1995F971BED}.Debug|x64.Build.0 = Debug|x64
+		{0601CD1F-6215-451F-B8CF-B1995F971BED}.Debug|x86.ActiveCfg = Debug|Win32
+		{0601CD1F-6215-451F-B8CF-B1995F971BED}.Debug|x86.Build.0 = Debug|Win32
+		{0601CD1F-6215-451F-B8CF-B1995F971BED}.Release|x64.ActiveCfg = Release|x64
+		{0601CD1F-6215-451F-B8CF-B1995F971BED}.Release|x64.Build.0 = Release|x64
+		{0601CD1F-6215-451F-B8CF-B1995F971BED}.Release|x86.ActiveCfg = Release|Win32
+		{0601CD1F-6215-451F-B8CF-B1995F971BED}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {93DD1ABA-7485-4AFC-88D2-EFB30D71C5FD}
+	EndGlobalSection
+EndGlobal
